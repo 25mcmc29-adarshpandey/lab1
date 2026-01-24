@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Gallery | CSS Box Model & Positioning</title>
+    <link rel="stylesheet" href="task3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><i class="fas fa-store"></i> TechGadget Store</h1>
+            <div class="cart-info">
+                <span id="cart-count">0</span> items in cart
+                <button class="view-cart-btn" >
+                    <i class="fas fa-shopping-cart"></i> View Cart
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            
+
+           
+            <section class="product-gallery">
+                <h2>Featured Products</h2>
+                <div class="products-container">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Wireless Headphones">
+                            <div class="image-overlay">
+                                <span>Premium Sound Quality</span>
+                            </div>
+                            <div class="product-tag">Best Seller</div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Wireless Headphones</h3>
+                            <p class="product-description">Noise-cancelling over-ear headphones with 30-hour battery life and premium sound quality.</p>
+                            <div class="product-price">$129.99</div>
+                            <button class="add-to-cart-btn" >
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Smart Watch">
+                            <div class="image-overlay">
+                                <span>Health & Fitness Tracker</span>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Smart Watch</h3>
+                            <p class="product-description">Feature-rich smartwatch with heart rate monitoring, GPS, and 7-day battery life.</p>
+                            <div class="product-price">$249.99</div>
+                            <button class="add-to-cart-btn" >
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Bluetooth Speaker">
+                            <div class="image-overlay">
+                                <span>360° Surround Sound</span>
+                            </div>
+                            <div class="product-tag">Sale</div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Bluetooth Speaker</h3>
+                            <p class="product-description">Portable Bluetooth speaker with 360° sound, waterproof design, and 15-hour playback.</p>
+                            <div class="product-price">
+                                <span class="original-price">$89.99</span>
+                                <span class="discounted-price">$69.99</span>
+                            </div>
+                            <button class="add-to-cart-btn" >
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Laptop">
+                            <div class="image-overlay">
+                                <span>Ultra-Thin Design</span>
+                            </div>
+                        </div>
+                        <div class="product-details">
+                            <h3 class="product-title">Ultrabook Laptop</h3>
+                            <p class="product-description">Lightweight laptop with 13-inch display, 16GB RAM, 512GB SSD, and 10-hour battery.</p>
+                            <div class="product-price">$999.99</div>
+                            <button class="add-to-cart-btn" >
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div id="cart-modal" class="modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Your Shopping Cart</h2>
+                        <span class="close-modal" >&times;</span>
+                    </div>
+                    <div class="modal-body">
+                        <div id="cart-items"></div>
+                        <div class="cart-total">
+                            <strong>Total: $<span id="cart-total">0.00</span></strong>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="checkout-btn" >Proceed to Checkout</button>
+                        <button class="clear-cart-btn" >Clear Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechGadget Store</h3>
+                    <p>Demonstrating CSS Box Model & Positioning</p>
+                </div>
+               
+                <div class="footer-section">
+                    <h4>Product Count:</h4>
+                    <span class="product-count">4</span> items in gallery
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Created to master CSS Box Model & Positioning | <span id="current-year"></span></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
