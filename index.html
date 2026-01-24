@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Blog</title>
+    <link rel="stylesheet" href="task2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+     
+    <header>
+        <div class="container">
+            <h1 class="logo">Tech Blog</h1>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Posts</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <button class="menu-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="posts">
+            <article class="post">
+                <div class="post-header">
+                    <span class="post-category">Web Dev</span>
+                    <span class="post-date">Dec 10, 2023</span>
+                </div>
+                <h2>Learning HTML5 Basics</h2>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="HTML code on screen">
+                </div>
+                <div class="post-content">
+                    <p>HTML5 is the latest version of HTML. It has new elements that make websites better. These include header, nav, section, article, and footer.</p>
+                    <p>Using HTML5 helps with SEO and accessibility. It's important for all web developers to learn.</p>
+                    <ul>
+                        <li>Better page structure</li>
+                        <li>Mobile friendly</li>
+                        <li>New form elements</li>
+                    </ul>
+                </div>
+                <div class="post-footer">
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">Web Dev</span>
+                        <span class="tag">Beginner</span>
+                    </div>
+                    <button class="like-btn" >❤️ <span>12</span></button>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="post-header">
+                    <span class="post-category">CSS</span>
+                    <span class="post-date">Dec 5, 2023</span>
+                </div>
+                <h2>CSS Tips for Beginners</h2>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Person working on computer">
+                </div>
+                <div class="post-content">
+                    <p>CSS makes websites look good. Here are simple tips:</p>
+                    <p>1. Use flexbox for layouts<br>2. Keep colors simple<br>3. Make it responsive<br>4. Use Google Fonts</p>
+                    <p>Practice makes perfect. Try making small projects first.</p>
+                </div>
+                <div class="post-footer">
+                    <div class="tags">
+                        <span class="tag">CSS</span>
+                        <span class="tag">Design</span>
+                        <span class="tag">Tips</span>
+                    </div>
+                    <button class="like-btn" >❤️ <span>8</span></button>
+                </div>
+            </article>
+
+           
+            <article class="post">
+                <div class="post-header">
+                    <span class="post-category">JavaScript</span>
+                    <span class="post-date">Nov 28, 2023</span>
+                </div>
+                <h2>Simple JavaScript Functions</h2>
+                <div class="post-image">
+                    <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="JavaScript code">
+                </div>
+                <div class="post-content">
+                    <p>JavaScript adds interactivity to websites. Start with these basics:</p>
+                    <div class="code-box">
+                        <code>
+                            function sayHello() {<br>
+                            &nbsp;&nbsp;console.log("Hello!");<br>
+                            }<br>
+                            sayHello();
+                        </code>
+                    </div>
+                    <p>This is a simple function. It prints "Hello!" in the console.</p>
+                </div>
+                <div class="post-footer">
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Code</span>
+                        <span class="tag">Functions</span>
+                    </div>
+                    <button class="like-btn">❤️ <span>15</span></button>
+                </div>
+            </article>
+        </section>
+
+        <aside class="sidebar">
+            <div class="sidebar-box">
+                <h3>About Me</h3>
+                <img src="https://images.pexels.com/photos/35537/child-children-girl-happy.jpg" alt="Author" class="author-img">
+                <p>Hello! I'm Adarsh Kumar Pandey. I write about web development. I love making simple websites.</p>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Categories</h3>
+                <ul class="category-list">
+                    <li><a href="#">Web Dev <span>5</span></a></li>
+                    <li><a href="#">CSS <span>3</span></a></li>
+                    <li><a href="#">JavaScript <span>4</span></a></li>
+                    <li><a href="#">Tips <span>2</span></a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Newsletter</h3>
+                <p>Get new posts in your email</p>
+                <form id="newsletter-form" >
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="sidebar-box">
+                <h3>Recent Comments</h3>
+                <div class="comment">
+                    <p>"Great post! Very helpful."</p>
+                    <span>- Sarah</span>
+                </div>
+                <div class="comment">
+                    <p>"Thanks for the simple explanation."</p>
+                    <span>- Mike</span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Simple Blog. Made with HTML, CSS & JS</p>
+            <div class="social-links">
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
